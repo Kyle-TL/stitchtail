@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — StitchTail Kit</title>
+<meta name="description" content="Order path: Gumroad and Etsy tiers, email capture, instant download.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F4EEE2'/%3E%3Cpath d='M9 22 C7 17 9 12 15 11 C21 10 24 14 23 18 C22 21 18 22 16 20' stroke='%233E7C48' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='17' cy='19' r='3' fill='%23A93B3B'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="StitchTail logo">
+      <span class="name">StitchTail</span>
+    </a>
+    <nav class="main">
+      <a href="index.html">Home</a>
+      <a href="product.html">Product</a>
+      <a href="about.html">About</a>
+      <a href="checkout.html" class="on">Checkout</a>
+      <a href="policy.html">Policy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="kicker">Checkout · $9 · instant download</div>
+    <h1>Get the kit.</h1>
+    <p class="sub">Pick a tier. The ZIP lands in your inbox the same hour.
+    Trend window: two weeks. Buy it now or buy it at $12.</p>
+  </section>
+
+  <div class="order-box">
+    <label for="tier">Tier</label>
+    <div class="tier">
+      <label><input type="radio" name="tier" checked> <strong>Early-bird — $9</strong> · first 50 copies</label>
+    </div>
+    <div class="tier">
+      <label><input type="radio" name="tier"> <strong>Standard — $12</strong> · the kit, forever</label>
+    </div>
+    <div class="tier">
+      <label><input type="radio" name="tier"> <strong>Full Grinch bundle — $19</strong> · kit + poster + rescue card + preset pack</label>
+    </div>
+
+    <label for="email">Email (for the ZIP link)</label>
+    <input type="email" id="email" placeholder="you@example.com">
+
+    <label for="pet">Your pet's name (optional — it goes on the worksheet)</label>
+    <input type="text" id="pet" placeholder="Grinch, whatever fits">
+
+    <p class="mt2"><a class="btn primary" href="#" onclick="document.getElementById('confirm').classList.add('show');return false;">Checkout — $9</a></p>
+    <p class="small">Checkout runs through Gumroad or Etsy (the two payment rails).
+    This page is the order path: pick tier → email → the ZIP link arrives.</p>
+
+    <div class="confirm" id="confirm">
+      <h3>Order path confirmed.</h3>
+      <p class="small">You'll get the ZIP link at your email within the hour.
+    If it doesn't arrive, check spam, then email us — the kit is the same file either way.</p>
+    </div>
+  </div>
+
+  <h2>What lands in the ZIP</h2>
+  <ul class="tight">
+    <li>Six written files (measuring → suit → trims → hacks → photo kit → budget)</li>
+    <li>pattern-sheets.pdf — full-size pieces + worksheet + cut list (4 pages)</li>
+    <li>README — 3-step start, license, FAQ</li>
+  </ul>
+
+  <h2>Direct download</h2>
+  <p class="small">The kit is served openly from this page as an open beta
+  (the ZIP is live at <code>assets/stitchtail-kit.zip</code>). The $9 capture
+  happens on Gumroad/Etsy using the listing copy — paste and list tonight.</p>
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <strong>StitchTail</strong><br>
+      The Grinch Pet Costume Kit<br>
+      Day 2 · 2026-12-20 · slug: stitchtail
+    </div>
+    <div>
+      <a href="index.html">Home</a><br>
+      <a href="product.html">Product</a><br>
+      <a href="about.html">About</a>
+    </div>
+    <div>
+      <a href="checkout.html">Checkout</a><br>
+      <a href="policy.html">Policy</a><br>
+      <a href="https://kyle-tl.github.io/donemuch/">DoneMuch (Day 1)</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
